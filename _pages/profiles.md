@@ -28,10 +28,6 @@ nav_order: 7
 
 - **[Mat Michalkiewicz](https://toomanymatts.github.io/)**
 
-### Masters
-
-- **Vishal Venkat**
-
 ### Undergrad
 
 - **Daniel Kim**
